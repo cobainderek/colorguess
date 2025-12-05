@@ -1,0 +1,193 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: radial-gradient(circle at top, #1d263b 0, #020617 55%, #000 100%);
+  color: #f9fafb;
+  transition: background-color 0.4s ease;
+  padding: 16px;
+}
+
+.container {
+  width: 100%;
+  max-width: 500px;
+  background: rgba(15, 23, 42, 0.95);
+  border-radius: 18px;
+  padding: 24px 20px 18px;
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.8);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(148, 163, 184, 0.2);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 8px;
+  font-size: 1.9rem;
+  letter-spacing: 1px;
+  background: linear-gradient(135deg, #22c55e, #22d3ee, #a855f7);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.subtitle {
+  text-align: center;
+  font-size: 0.96rem;
+  color: #9ca3af;
+  margin-bottom: 20px;
+}
+
+.game-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.tentativas {
+  font-weight: 600;
+  font-size: 0.95rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#tentativas-valor {
+  color: #fbbf24;
+}
+
+.label-input {
+  font-size: 0.9rem;
+  margin-top: 4px;
+  color: #e5e7eb;
+}
+
+#palpite {
+  margin-top: 4px;
+  padding: 11px 13px;
+  border-radius: 12px;
+  border: 1px solid #4b5563;
+  background: #020617;
+  color: #f9fafb;
+  outline: none;
+  font-size: 1rem;
+}
+
+#palpite::placeholder {
+  color: #6b7280;
+}
+
+#palpite:focus {
+  border-color: #22d3ee;
+  box-shadow: 0 0 0 1px rgba(34, 211, 238, 0.4);
+}
+
+.botoes {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+button {
+  flex: 1;
+  padding: 10px 12px;
+  border-radius: 999px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 0.96rem;
+  transition: transform 0.1s ease, box-shadow 0.12s ease, opacity 0.2s ease,
+    filter 0.15s ease;
+}
+
+#btnAdivinhar {
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  color: #052e16;
+  box-shadow: 0 8px 18px rgba(34, 197, 94, 0.35);
+}
+
+#btnJogarNovamente {
+  background: linear-gradient(135deg, #3b82f6, #2563eb);
+  color: #eff6ff;
+  box-shadow: 0 8px 18px rgba(59, 130, 246, 0.38);
+}
+
+button:hover {
+  transform: translateY(-1px) scale(1.01);
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.45);
+  filter: brightness(1.02);
+}
+
+button:active {
+  transform: translateY(0) scale(0.99);
+  box-shadow: none;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  box-shadow: none;
+  filter: grayscale(0.2);
+}
+
+.hidden {
+  display: none;
+}
+
+.mensagem {
+  min-height: 24px;
+  margin-top: 10px;
+  font-size: 0.95rem;
+}
+
+.mensagem.sucesso {
+  color: #bbf7d0;
+}
+
+.mensagem.erro {
+  color: #fecaca;
+}
+
+.mensagem.info {
+  color: #e5e7eb;
+}
+
+.cores-disponiveis {
+  margin-top: 10px;
+  font-size: 0.85rem;
+  color: #9ca3af;
+}
+
+.cores-disponiveis summary {
+  cursor: pointer;
+}
+
+.cores-disponiveis p {
+  margin-top: 4px;
+  line-height: 1.5;
+}
+
+.footer {
+  margin-top: 16px;
+  text-align: center;
+  font-size: 0.78rem;
+  color: #6b7280;
+}
+
+/* Responsivo */
+@media (max-width: 480px) {
+  .container {
+    padding: 20px 16px 16px;
+  }
+
+  h1 {
+    font-size: 1.7rem;
+  }
+}

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>ColorGuess DX | Derek Edition</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>🎮 ColorGuess DX</h1>
+    <p class="subtitle">
+      Bem-vindo ao laboratório de cores do Derek. Adivinhe a cor secreta usando nomes em inglês.
+    </p>
+
+    <section class="game-panel">
+      <p id="tentativas" class="tentativas">
+        Tentativas restantes: <span id="tentativas-valor">3</span>
+      </p>
+
+      <label for="palpite" class="label-input">Chuta uma cor aí (em inglês):</label>
+      <input
+        type="text"
+        id="palpite"
+        autocomplete="off"
+        placeholder="ex: red, blue, purple..."
+      />
+
+      <div class="botoes">
+        <button id="btnAdivinhar">Adivinhar</button>
+        <button id="btnJogarNovamente" class="hidden">Jogar de Novo</button>
+      </div>
+
+      <p id="mensagem" class="mensagem"></p>
+
+      <details class="cores-disponiveis">
+        <summary>Ver lista de cores permitidas (não vacila)</summary>
+        <p id="listaCores"></p>
+      </details>
+    </section>
+
+    <footer class="footer">
+      <p>Projeto Prático C3 – Jogo de Adivinhação de Cores</p>
+      <p>Desenvolvido por Derek Cobain – Estilo próprio, porra. 👾</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
